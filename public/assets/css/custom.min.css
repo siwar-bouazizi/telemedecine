@@ -1,0 +1,27 @@
+:root{
+    --vz-vertical-menu-width: 220px !important;
+}
+
+.app-menu.navbar-menu{
+    width: 220px !important;
+}
+
+.navbar-brand-box{
+    width: 220px !important;
+}
+
+.main-content{
+    margin-left: 220px !important;
+}
+
+.navbar-nav .nav-link{
+    padding: 12px 14px !important;
+}
+
+.navbar-nav .nav-link i{
+    margin-right: 8px !important;
+}
+
+.navbar-nav .nav-link span{
+    margin-left: 0 !important;
+}
